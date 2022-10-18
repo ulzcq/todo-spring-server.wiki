@@ -23,7 +23,7 @@ HTTP GET 요청을 서버로 전송했을 때 서버로부터 받은 HTML을 브
 - index.js의 일부로 ReactDom.render() 함수가 실행되며 이 함수가 동적으로 html 엘리먼트를 바꿔준다.
 - 렌더링 된 하위 엘리먼트는 render() 함수의 매개변수로 들어가는 <App />부분이다.
 
-> [SPA 참고1](https://poiemaweb.com/js-spa), [SPA 참고2](https://www.startupcode.kr/company/blog/archives/11)
+> [SPA 참고1](https://poiemaweb.com/js-spa), [SPA 참고2](https://paperblock.tistory.com/m/87), [SPA 참고3](https://www.startupcode.kr/company/blog/archives/11)
 
 > 참고: Ajax란 http://www.tcpschool.com/ajax/ajax_intro_basic
 
