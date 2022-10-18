@@ -14,7 +14,7 @@ HTTP GET 요청을 서버로 전송했을 때 서버로부터 받은 HTML을 브
 - 브라우저 스크린에 렌더트리의 각 노드를 그려준다
 
 ## SPA(Single Page Application)
-- SPA란 한번 웹 페이지를 로딩하면 새로고침하지 않는 이상 서버에게 새 HTML을 요청하지 않고 자바스크립트가 동적으로 HTML을 재구성해 만드는 클라이언트 애플리케이션을 말한다.
+- SPA란 한번 웹 페이지를 로딩하면 새로고침하지 않는 이상 서버에게 새 HTML을 요청하지 않고 자바스크립트가 동적으로 HTML을 재구성해 만드는 클라이언트 애플리케이션을 말한다. [이 포스팅을 참고](https://kku-jun.tistory.com/m/24?category=955569)
 - 이 렌더링 과정을 클라이언트-사이드 렌더링이라고 한다.
 - React.js나 Angular.js, Vue.js는 대중적인 SPA 라이브러리/프레임워크 이다.
 - 리액트의 index.html은 마지막에 bundle.js를 로딩하는 코드가 있고, bundle.js는 index.js를 포함하고 있다.
