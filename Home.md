@@ -5,7 +5,7 @@
 
 ## 새로 알게 된 것
 - [REST API 인증기법](https://github.com/ulzcq/todo-rest-api/wiki/REST-API-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EB%B2%95)
-- [JWT 생성 및 반환 구현](https://github.com/ulzcq/todo-rest-api/wiki/JWT-%EC%9D%B8%EC%A6%9D-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84)
+- [JWT 생성 및 반환 구현](https://github.com/ulzcq/todo-rest-api/wiki/JWT-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EB%B0%98%ED%99%98-%EA%B5%AC%ED%98%84)
 - [스프링 시큐리티와 서블릿 필터](#)
 - [JWT를 이용한 인증 구현](https://github.com/ulzcq/todo-rest-api/wiki/JWT%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%B8%EC%A6%9D-%EA%B5%AC%ED%98%84)
 
