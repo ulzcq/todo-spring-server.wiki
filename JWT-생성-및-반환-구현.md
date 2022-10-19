@@ -1,3 +1,7 @@
+_🥨 교재 259~265_
+
+## JWT 생성 및 반환 구현
+
 ![image](https://user-images.githubusercontent.com/43891587/196759883-b65cd7db-fe65-45a9-bbb8-f9a1d42a95ff.png)
 
 jwt 라이브러리를 사용해서 간편하게 토큰을 만들어보자.~ 우리는 jjwt를 사용해볼거다.
@@ -28,4 +32,3 @@ openssl rand -base64 172 | tr -d '\n' //(172 * 6) / 8 = 129 byte
 
 발급된 토큰을 Base64로 디코딩한 결과
 ![image](https://user-images.githubusercontent.com/43891587/196778690-c268a94c-a050-4d62-aa47-e1e5ebbb7422.png)
-
