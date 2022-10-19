@@ -5,6 +5,8 @@
 
 ## 새로 알게 된 것
 - [REST API 인증기법](https://github.com/ulzcq/todo-rest-api/wiki/REST-API-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EB%B2%95)
+- [JWT 인증로직 구현](https://github.com/ulzcq/todo-rest-api/wiki/JWT-%EC%9D%B8%EC%A6%9D-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84)
+- [스프링 시큐리티와 서블릿 필터](#)
 
 - CLI는 운영체제 의존성이 낮다. (데스크톱 애플리케이션의 GUI는 보통 운영체제마다 다르다)
 - 우리가 만들 FE 애플리케이션은 FE 클라이언트(React.js 애플리케이션)를 반환하는 역할만을 맡는 서버가 있다. 이런 방식으로 FE,BE를 분리할 수 있다.
