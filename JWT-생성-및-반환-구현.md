@@ -11,6 +11,7 @@ jwt 라이브러리를 사용해서 간편하게 토큰을 만들어보자.~ 우
 ## Secret key
 - HS512는 SHA-512를 사용한 HMAC-SHA 알고리즘이다. [참고](https://github.com/ueberauth/guardian/issues/152)
 - HS512로 서명하기 위해서는 시크릿키가 64~128 바이트여야 한다. 그러니까 최소 64바이트(512비트)이상이어야 한다. [참고](https://www.rfc-editor.org/rfc/rfc7518#section-3.2)
+- 알파벳은 1바이트니까.. 시크릿키는 최소 64글자 이상이어야 한다.
 
 ```
 The JWT JWA Specification (RFC 7518, Section 3.2) states that keys used with HS512 MUST have a size >= 512 bits (the key size must be greater than or equal to the hash output size).  Consider using the io.jsonwebtoken.security.Keys class's 'secretKeyFor(SignatureAlgorithm.HS512)' method to create a key guaranteed to be secure enough for HS512.  See https://tools.ietf.org/html/rfc7518#section-3.2 for more information.
