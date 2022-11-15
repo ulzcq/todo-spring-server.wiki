@@ -18,7 +18,7 @@ The JWT JWA Specification (RFC 7518, Section 3.2) states that keys used with HS5
 ```
 - OpenSSL을 사용해서 시크릿 키를 발급하면 된다. [출처](https://stackoverflow.com/questions/33960565/how-to-generate-a-hs512-secret-key-to-use-with-jwt)
 ```
-openssl rand -base64 172 | tr -d '\n' //(172 * 6) / 12 = 86 byte
+openssl rand -base64 172 | tr -d '\n' //(120 * 6) / 8 = 90 byte
 ```
 
 ## 테스트
