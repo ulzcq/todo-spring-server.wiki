@@ -6,7 +6,7 @@
 ## 새로 알게 된 것
 - [REST API 인증기법](https://github.com/ulzcq/todo-rest-api/wiki/REST-API-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EB%B2%95)
 - [JWT 생성 및 반환 구현](https://github.com/ulzcq/todo-rest-api/wiki/JWT-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EB%B0%98%ED%99%98-%EA%B5%AC%ED%98%84)
-- [스프링 시큐리티와 JWT를 이용한 인증 구현](https://github.com/ulzcq/todo-spring-server/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%8B%9C%ED%81%90%EB%A6%AC%ED%8B%B0%EC%99%80-%EC%84%9C%EB%B8%94%EB%A6%BF-%ED%95%84%ED%84%B0)
+- [스프링 시큐리티와 JWT를 이용한 인증 구현](https://github.com/ulzcq/todo-spring-server/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%8B%9C%ED%81%90%EB%A6%AC%ED%8B%B0%EC%99%80-JWT%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%B8%EC%A6%9D-%EA%B5%AC%ED%98%84)
 
 - CLI는 운영체제 의존성이 낮다. (데스크톱 애플리케이션의 GUI는 보통 운영체제마다 다르다)
 - 우리가 만들 FE 애플리케이션은 FE 클라이언트(React.js 애플리케이션)를 반환하는 역할만을 맡는 서버가 있다. 이런 방식으로 FE,BE를 분리할 수 있다.
