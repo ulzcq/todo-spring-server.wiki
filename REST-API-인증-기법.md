@@ -21,7 +21,7 @@ Authorization: Basic avGSKgsdngLVCmCSDGLcmslkdsnlfDF===
 
 ## 토큰 기반 인증
 - 토큰 : 사용자를 구별할 수 있는 문자열로, 최초 로그인 시 서버가 토큰을 만들어 반환하면 클라이언트는 이후 요청 시 토큰을 계속 넘겨 인증
-- id, pw를 매번 전송해야 할 필요가 없고, 유효기간을 정할 수 있고 이므이 로그아웃도 가능해 더 안전하다
+- id, pw를 매번 전송해야 할 필요가 없고, 유효기간을 정할 수 있고 임의 로그아웃도 가능해 더 안전하다
 - 그러나 Basic 인증에서 마주한 스케일 문제는 해결할 수 없다
 ```
 Authorization: Bearer eyJzdWIiOiJBY2Nlc3NUb2tlbiIsImV4cCI6MTY2NTgwODk4MywidXNlcm5hbWUiOiJzb25nIn0
