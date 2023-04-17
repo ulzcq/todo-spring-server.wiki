@@ -49,7 +49,7 @@ JWT는 {header}.{payload}.{signature}로 구성돼 있다.
 
 ![image](https://user-images.githubusercontent.com/43891587/196633226-4b624d09-e3b9-4199-93a1-438752a763e0.png)
 
-- 토큰과 리소스 접근 욫어이 오면, 토큰을 Base 64로 디코딩한다.
+- 토큰과 리소스 접근 요청이 오면, 토큰을 Base 64로 디코딩한다.
 - 디코딩해서 얻은 JSON을 {header}.{payload}.{signature}로 나눈다.
 - {header}.{payload}와 secret key로 전자서명을 만든 후 {signature}부분과 비교해 유효성을 검사한다.
   - header나 payload가 변경되지 않음(무결성)을 입증한다.
